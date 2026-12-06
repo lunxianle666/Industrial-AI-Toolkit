@@ -1,0 +1,416 @@
+[
+  {
+    "filename": "annotated_doc-0.0.5-py3-none-any.whl",
+    "name": "annotated-doc",
+    "version": "0.0.5",
+    "sha256": "117bac03a25ede5df5440e855b32d556049ca169ead221505badf432fed4b101",
+    "origin": "https://pypi.org/project/annotated-doc/0.0.5/",
+    "license_expression": "MIT",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "annotated_types-0.8.0-py3-none-any.whl",
+    "name": "annotated-types",
+    "version": "0.8.0",
+    "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+    "origin": "https://pypi.org/project/annotated-types/0.8.0/",
+    "license_expression": "MIT",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "anyio-4.15.1-py3-none-any.whl",
+    "name": "anyio",
+    "version": "4.15.1",
+    "sha256": "6152fdbbf9a77fdec97731721bebf7c4c44f7c29b424b0065826173efc7ed101",
+    "origin": "https://pypi.org/project/anyio/4.15.1/",
+    "license_expression": "MIT",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "attrs-26.1.0-py3-none-any.whl",
+    "name": "attrs",
+    "version": "26.1.0",
+    "sha256": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+    "origin": "https://pypi.org/project/attrs/26.1.0/",
+    "license_expression": "MIT",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "certifi-2026.10.18-py3-none-any.whl",
+    "name": "certifi",
+    "version": "2026.10.18",
+    "sha256": "73191c47aaa79da394e8fee2dbc2ec827432cab56311122c9e47abf79e390f62",
+    "origin": "https://pypi.org/project/certifi/2026.10.18/",
+    "license_expression": "MPL-2.0",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "cffi-2.1.1-cp312-cp312-win_amd64.whl",
+    "name": "cffi",
+    "version": "2.1.1",
+    "sha256": "f53e442b08449d42821fa4a4fba000095af9f62742a500f978a9f557ec44339a",
+    "origin": "https://pypi.org/project/cffi/2.1.1/",
+    "license_expression": "MIT-0",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "click-8.5.0-py3-none-any.whl",
+    "name": "click",
+    "version": "8.5.0",
+    "sha256": "255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360",
+    "origin": "https://pypi.org/project/click/8.5.0/",
+    "license_expression": "BSD-3-Clause",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "clr_loader-0.3.1-py3-none-any.whl",
+    "name": "clr_loader",
+    "version": "0.3.1",
+    "sha256": "cbad189de20d202a7d621956b0fc38049e13c9bf7ca2923441eff725cd121aa1",
+    "origin": "https://pypi.org/project/clr_loader/0.3.1/",
+    "license_expression": null,
+    "included_notice_count": 1
+  },
+  {
+    "filename": "colorama-0.4.6-py2.py3-none-any.whl",
+    "name": "colorama",
+    "version": "0.4.6",
+    "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+    "origin": "https://pypi.org/project/colorama/0.4.6/",
+    "license_expression": null,
+    "included_notice_count": 1
+  },
+  {
+    "filename": "h11-0.16.0-py3-none-any.whl",
+    "name": "h11",
+    "version": "0.16.0",
+    "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+    "origin": "https://pypi.org/project/h11/0.16.0/",
+    "license_expression": null,
+    "included_notice_count": 1
+  },
+  {
+    "filename": "hatchling-1.27.0-py3-none-any.whl",
+    "name": "hatchling",
+    "version": "1.27.0",
+    "sha256": "d3a2f3567c4f926ea39849cdf924c7e99e6686c9c8e288ae1037c8fa2a5d937b",
+    "origin": "https://pypi.org/project/hatchling/1.27.0/",
+    "license_expression": "MIT",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "httpcore-1.0.9-py3-none-any.whl",
+    "name": "httpcore",
+    "version": "1.0.9",
+    "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+    "origin": "https://pypi.org/project/httpcore/1.0.9/",
+    "license_expression": "BSD-3-Clause",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "httpx-0.28.1-py3-none-any.whl",
+    "name": "httpx",
+    "version": "0.28.1",
+    "sha256": "d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad",
+    "origin": "https://pypi.org/project/httpx/0.28.1/",
+    "license_expression": null,
+    "included_notice_count": 1
+  },
+  {
+    "filename": "httpx_sse-0.4.3-py3-none-any.whl",
+    "name": "httpx-sse",
+    "version": "0.4.3",
+    "sha256": "0ac1c9fe3c0afad2e0ebb25a934a59f4c7823b60792691f779fad2c5568830fc",
+    "origin": "https://pypi.org/project/httpx-sse/0.4.3/",
+    "license_expression": null,
+    "included_notice_count": 1
+  },
+  {
+    "filename": "idna-3.20-py3-none-any.whl",
+    "name": "idna",
+    "version": "3.20",
+    "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
+    "origin": "https://pypi.org/project/idna/3.20/",
+    "license_expression": "BSD-3-Clause",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "jsonschema-4.26.0-py3-none-any.whl",
+    "name": "jsonschema",
+    "version": "4.26.0",
+    "sha256": "d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce",
+    "origin": "https://pypi.org/project/jsonschema/4.26.0/",
+    "license_expression": "MIT",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "jsonschema_specifications-2025.9.1-py3-none-any.whl",
+    "name": "jsonschema-specifications",
+    "version": "2025.9.1",
+    "sha256": "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe",
+    "origin": "https://pypi.org/project/jsonschema-specifications/2025.9.1/",
+    "license_expression": "MIT",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "markdown_it_py-4.2.0-py3-none-any.whl",
+    "name": "markdown-it-py",
+    "version": "4.2.0",
+    "sha256": "9f7ebbcd14fe59494226453aed97c1070d83f8d24b6fc3a3bcf9a38092641c4a",
+    "origin": "https://pypi.org/project/markdown-it-py/4.2.0/",
+    "license_expression": null,
+    "included_notice_count": 2
+  },
+  {
+    "filename": "mcp-1.30.0-py3-none-any.whl",
+    "name": "mcp",
+    "version": "1.30.0",
+    "sha256": "666edb5009503e1047c9d60346a756f94b261f05cc2625f23d41c728ffc484d0",
+    "origin": "https://pypi.org/project/mcp/1.30.0/",
+    "license_expression": null,
+    "included_notice_count": 1
+  },
+  {
+    "filename": "mdurl-0.1.2-py3-none-any.whl",
+    "name": "mdurl",
+    "version": "0.1.2",
+    "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+    "origin": "https://pypi.org/project/mdurl/0.1.2/",
+    "license_expression": null,
+    "included_notice_count": 1
+  },
+  {
+    "filename": "numpy-2.5.3-cp312-cp312-win_amd64.whl",
+    "name": "numpy",
+    "version": "2.5.3",
+    "sha256": "0a59a421a32580a009e8a1751345bf829631b990dc1794b80514ab722b435def",
+    "origin": "https://pypi.org/project/numpy/2.5.3/",
+    "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+    "included_notice_count": 17
+  },
+  {
+    "filename": "packaging-26.4-py3-none-any.whl",
+    "name": "packaging",
+    "version": "26.4",
+    "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+    "origin": "https://pypi.org/project/packaging/26.4/",
+    "license_expression": "Apache-2.0 OR BSD-2-Clause",
+    "included_notice_count": 3
+  },
+  {
+    "filename": "pathspec-1.1.1-py3-none-any.whl",
+    "name": "pathspec",
+    "version": "1.1.1",
+    "sha256": "a00ce642f577bf7f473932318056212bc4f8bfdf53128c78bbd5af0b9b20b189",
+    "origin": "https://pypi.org/project/pathspec/1.1.1/",
+    "license_expression": null,
+    "included_notice_count": 1
+  },
+  {
+    "filename": "pluggy-1.7.0-py3-none-any.whl",
+    "name": "pluggy",
+    "version": "1.7.0",
+    "sha256": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+    "origin": "https://pypi.org/project/pluggy/1.7.0/",
+    "license_expression": null,
+    "included_notice_count": 1
+  },
+  {
+    "filename": "pycparser-3.0-py3-none-any.whl",
+    "name": "pycparser",
+    "version": "3.0",
+    "sha256": "b727414169a36b7d524c1c3e31839a521725078d7b2ff038656844266160a992",
+    "origin": "https://pypi.org/project/pycparser/3.0/",
+    "license_expression": "BSD-3-Clause",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "pydantic-2.13.5-py3-none-any.whl",
+    "name": "pydantic",
+    "version": "2.13.5",
+    "sha256": "346a034f080da3755d8e9cb5e00e8b07de1d39e4f6e2c87d8ab7cafa0b269a73",
+    "origin": "https://pypi.org/project/pydantic/2.13.5/",
+    "license_expression": "MIT",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "pydantic_core-2.46.5-cp312-cp312-win_amd64.whl",
+    "name": "pydantic_core",
+    "version": "2.46.5",
+    "sha256": "5e81740c09e310f5aa5cbd3e434a01c154d4bef93241c7877b39f211d2b78ba8",
+    "origin": "https://pypi.org/project/pydantic_core/2.46.5/",
+    "license_expression": "MIT",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "pydantic_settings-2.15.0-py3-none-any.whl",
+    "name": "pydantic-settings",
+    "version": "2.15.0",
+    "sha256": "0ba092c291c94baceb5eff768aa0d56400a457585bc0175925a5a5510303da42",
+    "origin": "https://pypi.org/project/pydantic-settings/2.15.0/",
+    "license_expression": "MIT",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "pygments-2.21.0-py3-none-any.whl",
+    "name": "Pygments",
+    "version": "2.21.0",
+    "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+    "origin": "https://pypi.org/project/Pygments/2.21.0/",
+    "license_expression": "BSD-2-Clause",
+    "included_notice_count": 2
+  },
+  {
+    "filename": "pyjwt-2.15.1-py3-none-any.whl",
+    "name": "PyJWT",
+    "version": "2.15.1",
+    "sha256": "42d59d631f7768a1028a64c7ff581a9bf7519804daf91fc5b6c56e30eec5e193",
+    "origin": "https://pypi.org/project/PyJWT/2.15.1/",
+    "license_expression": "MIT",
+    "included_notice_count": 2
+  },
+  {
+    "filename": "python_dotenv-1.2.4-py3-none-any.whl",
+    "name": "python-dotenv",
+    "version": "1.2.4",
+    "sha256": "42269a8a5b3fd54ffa6f3d84b18abed50064717576b4ecf03dc4a55d8aa04fdc",
+    "origin": "https://pypi.org/project/python-dotenv/1.2.4/",
+    "license_expression": null,
+    "included_notice_count": 1
+  },
+  {
+    "filename": "python_multipart-0.0.32-py3-none-any.whl",
+    "name": "python-multipart",
+    "version": "0.0.32",
+    "sha256": "ff6d3f776f16878c894e52e107296ffc890e913c611b1a4ec6c44e2821fe2e23",
+    "origin": "https://pypi.org/project/python-multipart/0.0.32/",
+    "license_expression": "Apache-2.0",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "pythonnet-3.2.0-cp311.cp312.cp313.cp314.cp315-none-any.whl",
+    "name": "pythonnet",
+    "version": "3.2.0",
+    "sha256": "c8c7946d291156ffc1d5f22c001a63c6776947ce3c64da800ccea8181ddb1abe",
+    "origin": "https://pypi.org/project/pythonnet/3.2.0/",
+    "license_expression": "MIT",
+    "included_notice_count": 2
+  },
+  {
+    "filename": "pywin32-312-cp312-cp312-win_amd64.whl",
+    "name": "pywin32",
+    "version": "312",
+    "sha256": "b457f6d628a47e8a7346ce22acb7e1a46a4a78b52e1d17e1af56871bd19a93bc",
+    "origin": "https://pypi.org/project/pywin32/312/",
+    "license_expression": null,
+    "included_notice_count": 8
+  },
+  {
+    "filename": "referencing-0.37.0-py3-none-any.whl",
+    "name": "referencing",
+    "version": "0.37.0",
+    "sha256": "381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231",
+    "origin": "https://pypi.org/project/referencing/0.37.0/",
+    "license_expression": "MIT",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "rich-15.0.0-py3-none-any.whl",
+    "name": "rich",
+    "version": "15.0.0",
+    "sha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb",
+    "origin": "https://pypi.org/project/rich/15.0.0/",
+    "license_expression": null,
+    "included_notice_count": 1
+  },
+  {
+    "filename": "rpds_py-2026.6.3-cp312-cp312-win_amd64.whl",
+    "name": "rpds-py",
+    "version": "2026.6.3",
+    "sha256": "2c958bf94822e9290a40aaf2a822d4bc5c88099093e3948ad6c571eca9272e5f",
+    "origin": "https://pypi.org/project/rpds-py/2026.6.3/",
+    "license_expression": "MIT",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "shellingham-1.5.4-py2.py3-none-any.whl",
+    "name": "shellingham",
+    "version": "1.5.4",
+    "sha256": "7ecfff8f2fd72616f7481040475a65b2bf8af90a56c89140852d1120324e8686",
+    "origin": "https://pypi.org/project/shellingham/1.5.4/",
+    "license_expression": null,
+    "included_notice_count": 1
+  },
+  {
+    "filename": "sqlite_vec-0.1.9-py3-none-win_amd64.whl",
+    "name": "sqlite-vec",
+    "version": "0.1.9",
+    "sha256": "4a28dc12fa4b53d7b1dced22da2488fade444e96b5d16fd2d698cd670675cf32",
+    "origin": "https://pypi.org/project/sqlite-vec/0.1.9/",
+    "license_expression": null,
+    "included_notice_count": 0
+  },
+  {
+    "filename": "sse_starlette-3.5.0-py3-none-any.whl",
+    "name": "sse-starlette",
+    "version": "3.5.0",
+    "sha256": "3e6e1070df3f0f5d9cea81496de92dbb72f6721871d99748ece67441dd8b7997",
+    "origin": "https://pypi.org/project/sse-starlette/3.5.0/",
+    "license_expression": "BSD-3-Clause",
+    "included_notice_count": 2
+  },
+  {
+    "filename": "starlette-1.7.0-py3-none-any.whl",
+    "name": "starlette",
+    "version": "1.7.0",
+    "sha256": "67f8e99895493dd2911a03f11314af6ceebeae4e704bb9f43dfc6a9db151c93e",
+    "origin": "https://pypi.org/project/starlette/1.7.0/",
+    "license_expression": "BSD-3-Clause",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "trove_classifiers-2026.9.21.13-py3-none-any.whl",
+    "name": "trove-classifiers",
+    "version": "2026.9.21.13",
+    "sha256": "8b1ff4f9c191b1040b71c37f1e445ab99732911e3cd91de52838453a854d7a17",
+    "origin": "https://pypi.org/project/trove-classifiers/2026.9.21.13/",
+    "license_expression": null,
+    "included_notice_count": 1
+  },
+  {
+    "filename": "typer-0.27.2-py3-none-any.whl",
+    "name": "typer",
+    "version": "0.27.2",
+    "sha256": "b3a5fc4342d5fc8fda8fc3010b1cf117e9249aab7fae800c2eff62fd3842d97d",
+    "origin": "https://pypi.org/project/typer/0.27.2/",
+    "license_expression": "MIT",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "typing_extensions-4.16.0-py3-none-any.whl",
+    "name": "typing_extensions",
+    "version": "4.16.0",
+    "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+    "origin": "https://pypi.org/project/typing_extensions/4.16.0/",
+    "license_expression": "PSF-2.0",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "typing_inspection-0.4.4-py3-none-any.whl",
+    "name": "typing-inspection",
+    "version": "0.4.4",
+    "sha256": "65b8397ba37ccbce054456aaccddfc91e6e3083c92824df348d96ca832f3f147",
+    "origin": "https://pypi.org/project/typing-inspection/0.4.4/",
+    "license_expression": "MIT",
+    "included_notice_count": 1
+  },
+  {
+    "filename": "uvicorn-0.54.0-py3-none-any.whl",
+    "name": "uvicorn",
+    "version": "0.54.0",
+    "sha256": "505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf",
+    "origin": "https://pypi.org/project/uvicorn/0.54.0/",
+    "license_expression": "BSD-3-Clause",
+    "included_notice_count": 1
+  }
+]

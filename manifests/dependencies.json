@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "os": "Windows x64",
+  "tested_os": "Windows build 26200",
+  "host_python": "3.12.10",
+  "nx_file_version": "12.0.0.27",
+  "nx_python": "3.6.1",
+  "nx_agent": {
+    "tag": "v0.4.0-rc.1",
+    "commit": "75006f5e7ff96e162b5745b1cb10462b69e9f103"
+  },
+  "vtk": {
+    "vtk": "9.6.2",
+    "numpy": "2.5.3"
+  },
+  "mcp": {
+    "nxopen-mcp": "0.2.0",
+    "mcp": "1.30.0",
+    "sqlite-vec": "0.1.9",
+    "typer": "0.27.2",
+    "numpy": "2.5.3"
+  },
+  "origins": {
+    "nxopen_mcp": {
+      "repo": "https://github.com/mingfeng6684/nxopen-mcp",
+      "commit": "7a9d7cc0e4f158a545c8e2c4953cf32f05df20d5",
+      "source_zip_sha256": "1cb956e8ebec8f190211af8bbf8f5165b77fa89f7ec8d57ee35ec82f3b33a735"
+    },
+    "nxopen_journal": {
+      "repo": "https://github.com/EVOL233awa/nxopen-journal",
+      "tag": "v1.7.1",
+      "commit": "34b57f0cc012aa8dd6cb54264e607faecbeaa004"
+    }
+  },
+  "ancillary": {
+    "PyMuPDF": "1.28.2",
+    "ezdxf": "1.4.4",
+    "PowerShell": "7.7.0",
+    "Git": "2.47.1.1",
+    "pythonnet": "3.2.0"
+  }
+}

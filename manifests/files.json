@@ -1,0 +1,713 @@
+{
+  "schema": 1,
+  "files": {
+    ".agents/skills/industrial-ai-toolkit/SKILL.md": {
+      "size": 597,
+      "sha256": "997876bfb0510ea9cba578a02e559cd58fd53c5065a8d2b5c93e81add0c29cf5"
+    },
+    ".gitattributes": {
+      "size": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    ".github/ISSUE_TEMPLATE/bug_report.md": {
+      "size": 502,
+      "sha256": "c70193f971be7e93b13fc1340c6ab2fb53df030cc60c2b1e00ce3d12f12076e2"
+    },
+    ".github/ISSUE_TEMPLATE/module_proposal.md": {
+      "size": 430,
+      "sha256": "b6b352f5d62f63f9192d06bb8e91610d9c29fb936baf7bf0664d2152d99e6ba1"
+    },
+    ".gitignore": {
+      "size": 167,
+      "sha256": "f8b047fd631a35e967a467b50989fab9ca901f446152d852a3fcf985b7eebf91"
+    },
+    "CHANGELOG.md": {
+      "size": 578,
+      "sha256": "fed955275c0c9f6b1a80391a9a04dee2392212096d50f65b8b57e8626947c6ef"
+    },
+    "CONTRIBUTING.md": {
+      "size": 641,
+      "sha256": "29061765b95afb6a801d575c196ef3b6ae358888dba0ab4d21403796a44802ee"
+    },
+    "LICENSE": {
+      "size": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "NOTICE": {
+      "size": 265,
+      "sha256": "81a3b5d31a4696906dc9f84e017f93e0fa69cc865b460f2fddaa605902df98ec"
+    },
+    "README.md": {
+      "size": 1561,
+      "sha256": "7b242ec1cdd9c62ca459cdc7bbdda3ac8f834fa70c239e35a5e28b801a61a170"
+    },
+    "README.zh-CN.md": {
+      "size": 1387,
+      "sha256": "d6bfabccefe4e530d1cc04e09d79a81a9c7c2b082ce466cab64c5487feb377f1"
+    },
+    "SECURITY.md": {
+      "size": 715,
+      "sha256": "20bba2bff457a125af9f0403fc97bcb16d5c0d4e9532fb7470e7179de4d67176"
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "size": 2223,
+      "sha256": "65c763818203a54a72f9b1620d0739756774f5b0a8cde31309b24a8f41fdb51e"
+    },
+    "backup.ps1": {
+      "size": 250,
+      "sha256": "2f7899c74214a49745dc6b90c056bdac6f50897bda714cb2f3ebefd71e5363ad"
+    },
+    "cad/smoke.py": {
+      "size": 1002,
+      "sha256": "82949d4417ff3dd03a91921a904e89e5bee0b96bc9f5e0ede1a50f260b070c53"
+    },
+    "configs/toolkit.example.json": {
+      "size": 88,
+      "sha256": "593a726196e1f71415ab8276ed0d41c1d65c339354a763e5662067b3a91dc329"
+    },
+    "core/deploy.py": {
+      "size": 10610,
+      "sha256": "b42030c2cda81d3f1680b8ec858f47aab35366e20af7febb7cf487868b2e722b"
+    },
+    "core/toolkit.py": {
+      "size": 15244,
+      "sha256": "35ed1418bdc2c26156a8fc856a937fb8241cca8fb223b03002cf633ba2cfc8b7"
+    },
+    "docs/capabilities.md": {
+      "size": 1046,
+      "sha256": "88340cac2de898a3ca0e1e7f719f8e43d8ff3ae232874fe6dec77a8d52ee9559"
+    },
+    "docs/deployment.md": {
+      "size": 4007,
+      "sha256": "4558c14c9460409e5c5b523cb1087f885e415dfa51ae6cd88276bfe4df387617"
+    },
+    "docs/known-limitations.md": {
+      "size": 1733,
+      "sha256": "d5f9c1f4ce86e719451aca52a2cc81ccbc774ad802210ebad2ddd624e5e70d08"
+    },
+    "docs/licenses.md": {
+      "size": 735,
+      "sha256": "6e129a76976644741fba1d1c34b654e5b26d7eed7e679a21e13ceb9eb3c4af43"
+    },
+    "docs/module-extension.md": {
+      "size": 1004,
+      "sha256": "ee46843d08325b520e80972c0d4a56f08955e24654802ff07330a154bae1890a"
+    },
+    "docs/release-notes.en.md": {
+      "size": 1977,
+      "sha256": "53f8529a1fd9a71b29176aa8b54953e251f05c3c34e6ff65857f4dd4abc68102"
+    },
+    "docs/release-notes.zh-CN.md": {
+      "size": 1590,
+      "sha256": "98eb68048823d70577e1de334375a2a63626cd598247cfc37fa0df8befd46e3f"
+    },
+    "docs/version-management.md": {
+      "size": 1180,
+      "sha256": "2b2a9faf3a5fc7707ff89981c7eac83e4679e5405c5dc6e516352b9a6e918f08"
+    },
+    "docs/workflows.md": {
+      "size": 1824,
+      "sha256": "69d8a96b5dfdca6700990e7d52b734b4e462c2c7ed9197e3b150841079175ef9"
+    },
+    "doctor.ps1": {
+      "size": 250,
+      "sha256": "9fd5ab70e5a233007f44eddc82cdc5813a1a127eb7ce8dd3b61ecb2970ec7669"
+    },
+    "examples/OFFLINE_AMBIGUOUS.nc.txt": {
+      "size": 49,
+      "sha256": "01499494463175bde064c127246b88b64907b93556a0c2d8588067e8b1b0aebc"
+    },
+    "examples/OFFLINE_SYNTHETIC_INPUT.nc.txt": {
+      "size": 113,
+      "sha256": "c4840442afa0d175a283fa91534d8ed0996fc3599387c5e3b5540badbf8c2548"
+    },
+    "examples/README.md": {
+      "size": 2802,
+      "sha256": "7ff279ec331ea860b2eee199793661145f85c4866b5778f5c379b0445a60b9c1"
+    },
+    "examples/tetra-closed.json": {
+      "size": 695,
+      "sha256": "e863e5d4bce3770f5b9a4242c63df3f903184dbc26b389d7a5a580e21945e0f4"
+    },
+    "examples/tetra-open.json": {
+      "size": 536,
+      "sha256": "feccc5c43f2427509d01b9f2bb5496ceb944f2d5dac81c59a6fda7b637859d5e"
+    },
+    "install.ps1": {
+      "size": 252,
+      "sha256": "225eed7ff653b1c8e498418337ae994661ce281439bae92adb7da8088bd766bc"
+    },
+    "integrations/launch_nxopen_mcp.py": {
+      "size": 4630,
+      "sha256": "14e988dc552df63df8de6449a6120d9d19ec8249b90522f6163d55b60caef1c1"
+    },
+    "integrations/nxopen-mcp/LICENSE": {
+      "size": 1080,
+      "sha256": "7318a4a1abf9d83a64efc88b8d466efea81173ac252b53de2cb0a8b31c323372"
+    },
+    "integrations/nxopen-mcp/README.md": {
+      "size": 414,
+      "sha256": "66a8ec5d1dedf5817f218e799adb2699270d2748baa4ec127bf9a44c75558a58"
+    },
+    "integrations/nxopen-mcp/pyproject.toml": {
+      "size": 1130,
+      "sha256": "dd75881b0dd7f4c4ed56b7b5395c052741c7ad5cd410c7046003ebdbe4fda57c"
+    },
+    "integrations/nxopen-mcp/src/nxopen_mcp/__init__.py": {
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "integrations/nxopen-mcp/src/nxopen_mcp/cli.py": {
+      "size": 4181,
+      "sha256": "396c8534123b65a8d616cacc9bd33f9377adf303659c10779228be32acfef321"
+    },
+    "integrations/nxopen-mcp/src/nxopen_mcp/indexer/__init__.py": {
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "integrations/nxopen-mcp/src/nxopen_mcp/indexer/build.py": {
+      "size": 9249,
+      "sha256": "4bc1b03847ca72c3269d379656d80cb4b63a2b30c1742702e8aa1ff8724a41fd"
+    },
+    "integrations/nxopen-mcp/src/nxopen_mcp/indexer/embedder.py": {
+      "size": 3405,
+      "sha256": "b09dfae99fa4f94bec0447bcc440d79df1e9c7b9a28c8f1b79b698c99cebe6c4"
+    },
+    "integrations/nxopen-mcp/src/nxopen_mcp/indexer/inheritance.py": {
+      "size": 1751,
+      "sha256": "4b5e79c9c7404f7f9a1235b0aad07871187e525fbd2101170cbeb507c6517d30"
+    },
+    "integrations/nxopen-mcp/src/nxopen_mcp/indexer/parser.py": {
+      "size": 3032,
+      "sha256": "dd2f6bb937de9b5af333b79f47f73c65f69752f9159b280a712d49bb6c40ab80"
+    },
+    "integrations/nxopen-mcp/src/nxopen_mcp/retrieval/__init__.py": {
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "integrations/nxopen-mcp/src/nxopen_mcp/retrieval/hybrid.py": {
+      "size": 3486,
+      "sha256": "3f64a4f7dbc8443cdff0745e343a410d2793d8ec7377a34567d1c0f1c86df471"
+    },
+    "integrations/nxopen-mcp/src/nxopen_mcp/retrieval/store.py": {
+      "size": 7637,
+      "sha256": "c0e981264a60d47694c6bdfef92ac66541a873c8818b937096892e78bcd87685"
+    },
+    "integrations/nxopen-mcp/src/nxopen_mcp/server.py": {
+      "size": 5579,
+      "sha256": "666adf7eb8d2d6d95cab8b64abfea716928521a7aea5e646c3f759a1ba33ec68"
+    },
+    "integrations/rebuild_exact_index.py": {
+      "size": 2205,
+      "sha256": "26e940d9ff155ea7c5b0bf373c64dab80aa025c864a380189b3592346e6fb4d0"
+    },
+    "licenses/mcp-python/PyJWT/licenses/AUTHORS.rst": {
+      "size": 322,
+      "sha256": "925ce43461029eedbf558ec0b7cf7fc4b045def5120ebb97937c70814071cf07"
+    },
+    "licenses/mcp-python/PyJWT/licenses/LICENSE": {
+      "size": 1085,
+      "sha256": "797a7a20231d4c433e9f1911db1731d06b5828b98f499819a034f7c0f56f5ce5"
+    },
+    "licenses/mcp-python/Pygments/licenses/AUTHORS": {
+      "size": 11048,
+      "sha256": "71a83872ad82f57be692cf827e048e2cd51d45169cfa1ea3f28706d97a872c0f"
+    },
+    "licenses/mcp-python/Pygments/licenses/LICENSE": {
+      "size": 1331,
+      "sha256": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17"
+    },
+    "licenses/mcp-python/annotated-doc/licenses/LICENSE": {
+      "size": 1086,
+      "sha256": "fff170779a6acbf65abdb405c087f1cee1786691e4a96a4034517e4a504a0cdf"
+    },
+    "licenses/mcp-python/annotated-types/licenses/LICENSE": {
+      "size": 1083,
+      "sha256": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d"
+    },
+    "licenses/mcp-python/anyio/licenses/LICENSE": {
+      "size": 1081,
+      "sha256": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0"
+    },
+    "licenses/mcp-python/attrs/licenses/LICENSE": {
+      "size": 1109,
+      "sha256": "882115c95dfc2af1eeb6714f8ec6d5cbcabf667caff8729f42420da63f714e9f"
+    },
+    "licenses/mcp-python/certifi/licenses/LICENSE": {
+      "size": 989,
+      "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
+    },
+    "licenses/mcp-python/cffi/licenses/LICENSE": {
+      "size": 1123,
+      "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+    },
+    "licenses/mcp-python/click/licenses/LICENSE.txt": {
+      "size": 1475,
+      "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
+    },
+    "licenses/mcp-python/clr_loader/licenses/LICENSE": {
+      "size": 1079,
+      "sha256": "dd6bdca10cdc3b24c6b0b6cef5fd611b7feb6917f127833283ddcdb310d3b453"
+    },
+    "licenses/mcp-python/colorama/licenses/LICENSE.txt": {
+      "size": 1491,
+      "sha256": "cac35c02686e5d04a5a7140bfb3b36e73aed496656e891102e428886d7930318"
+    },
+    "licenses/mcp-python/h11/licenses/LICENSE.txt": {
+      "size": 1124,
+      "sha256": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361"
+    },
+    "licenses/mcp-python/hatchling/licenses/LICENSE.txt": {
+      "size": 1088,
+      "sha256": "7f143a8127ad4873862d70854b5bd2abd0085aa73e64fd2b08704a3b9f5c07fc"
+    },
+    "licenses/mcp-python/httpcore/licenses/LICENSE.md": {
+      "size": 1518,
+      "sha256": "fdcb59154c74cbaba16a11242f7740bea9f23d6feb5547917d8c5f94a80392a5"
+    },
+    "licenses/mcp-python/httpx-sse/licenses/LICENSE": {
+      "size": 1072,
+      "sha256": "beec67e4ee83a7af26f242bed9987aa863d6d2dfb776106aa2360c4187f31901"
+    },
+    "licenses/mcp-python/httpx/licenses/LICENSE.md": {
+      "size": 1508,
+      "sha256": "4ec59d544f12b5f539a3a716fd321ac58ccd8030b465221f2c880200cdf28d8d"
+    },
+    "licenses/mcp-python/idna/licenses/LICENSE.md": {
+      "size": 1541,
+      "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
+    },
+    "licenses/mcp-python/jsonschema-specifications/licenses/COPYING": {
+      "size": 1057,
+      "sha256": "42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c"
+    },
+    "licenses/mcp-python/jsonschema/licenses/COPYING": {
+      "size": 1057,
+      "sha256": "4f92a015a13c4d1a040bef018aa13430b4f1bc73b41b16bb846c346766de7439"
+    },
+    "licenses/mcp-python/markdown-it-py/licenses/LICENSE": {
+      "size": 1078,
+      "sha256": "4a2260d6e2cd0f5a151a1e86dbfe7d3ed552b1e2beabf9941c1ba5c49cbce484"
+    },
+    "licenses/mcp-python/markdown-it-py/licenses/LICENSE.markdown-it": {
+      "size": 1073,
+      "sha256": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473"
+    },
+    "licenses/mcp-python/mcp/licenses/LICENSE": {
+      "size": 1071,
+      "sha256": "5e13dbbc1d120fc2a03cecde7c91424ae2d7de11b63d58ded2f4431e261ee50d"
+    },
+    "licenses/mcp-python/mdurl/LICENSE": {
+      "size": 2338,
+      "sha256": "7c605df6e28667a9603118e98274f64a49ce3eed0d26fccce9534a345e0ef955"
+    },
+    "licenses/mcp-python/numpy/licenses/LICENSE.txt": {
+      "size": 45831,
+      "sha256": "a804dff0ead9fadc5293456410bcbfc32bf024be9c4513459663fb7b442d2341"
+    },
+    "licenses/mcp-python/numpy/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt": {
+      "size": 1039,
+      "sha256": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150"
+    },
+    "licenses/mcp-python/numpy/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING": {
+      "size": 704,
+      "sha256": "aea41976c720f91bd19725c16916a1ace40eb1ea42620d340e587a5de4bbcea0"
+    },
+    "licenses/mcp-python/numpy/licenses/numpy/_core/src/highway/LICENSE": {
+      "size": 21155,
+      "sha256": "d208152e2777ffd0126eacc1bd21c0320d69e4e6b622d21a2a12a47e8ef73763"
+    },
+    "licenses/mcp-python/numpy/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt": {
+      "size": 1441,
+      "sha256": "b0fd592d4ead563148e3977e7b589169d46a5ef2ff133c755a81af880a3fc919"
+    },
+    "licenses/mcp-python/numpy/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md": {
+      "size": 1542,
+      "sha256": "a732977853530066790c42817087f4829b518dd98d340c916acbfd227e39d3cb"
+    },
+    "licenses/mcp-python/numpy/licenses/numpy/_core/src/umath/svml/LICENSE": {
+      "size": 1573,
+      "sha256": "585483905b13d4b42f800c55ba99e89d6e2e33ccd5f503e201c07531d148ff41"
+    },
+    "licenses/mcp-python/numpy/licenses/numpy/fft/pocketfft/LICENSE.md": {
+      "size": 1523,
+      "sha256": "8db000e158c162e7249787852d8c69764706502ccee725c06641b31c1e95c8af"
+    },
+    "licenses/mcp-python/numpy/licenses/numpy/linalg/lapack_lite/LICENSE.txt": {
+      "size": 2314,
+      "sha256": "19060ef465e1797d682ee0fc3081bd25ab1395e995e43d25c9d13c95d9a3cd6b"
+    },
+    "licenses/mcp-python/numpy/licenses/numpy/ma/LICENSE": {
+      "size": 1616,
+      "sha256": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7"
+    },
+    "licenses/mcp-python/numpy/licenses/numpy/random/LICENSE.md": {
+      "size": 3582,
+      "sha256": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a"
+    },
+    "licenses/mcp-python/numpy/licenses/numpy/random/src/distributions/LICENSE.md": {
+      "size": 2805,
+      "sha256": "cf5619f25b112d5ce7c896efffc8e610bcb345dfadcc19f2c1460aa48fff2c9e"
+    },
+    "licenses/mcp-python/numpy/licenses/numpy/random/src/mt19937/LICENSE.md": {
+      "size": 2986,
+      "sha256": "92c10699884321f1c2947fe2a70ab23b0fbf1507f756d89dd08f38c61fc3d4fa"
+    },
+    "licenses/mcp-python/numpy/licenses/numpy/random/src/pcg64/LICENSE.md": {
+      "size": 1176,
+      "sha256": "41190663b77bee5302386495a07b7eabfbfa571aa0ae2f11da6764162062fc4f"
+    },
+    "licenses/mcp-python/numpy/licenses/numpy/random/src/philox/LICENSE.md": {
+      "size": 1540,
+      "sha256": "322ac46d870c8aeead6c53adcccc839296fb3c8e456eae155081297daf7f8013"
+    },
+    "licenses/mcp-python/numpy/licenses/numpy/random/src/sfc64/LICENSE.md": {
+      "size": 1253,
+      "sha256": "28cad82ce1379dc529df30da78ec012d7d0d1d576b03ddcb93388aee53659f59"
+    },
+    "licenses/mcp-python/numpy/licenses/numpy/random/src/splitmix64/LICENSE.md": {
+      "size": 340,
+      "sha256": "454ec7350e478e037061850b67395753b425b1cb0a34bbc26290b020bf89d763"
+    },
+    "licenses/mcp-python/packaging/licenses/LICENSE": {
+      "size": 197,
+      "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+    },
+    "licenses/mcp-python/packaging/licenses/LICENSE.APACHE": {
+      "size": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    "licenses/mcp-python/packaging/licenses/LICENSE.BSD": {
+      "size": 1344,
+      "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+    },
+    "licenses/mcp-python/pathspec/licenses/LICENSE": {
+      "size": 16726,
+      "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+    },
+    "licenses/mcp-python/pluggy/licenses/LICENSE": {
+      "size": 1110,
+      "sha256": "d6b65e6c213a5d0b577911d34d6e5949b9f59d76c238c5071a2f3fc16cfb2606"
+    },
+    "licenses/mcp-python/pycparser/licenses/LICENSE": {
+      "size": 1543,
+      "sha256": "0c846399369ea76ddd7b5c44fe6d16497415fcf015f5cbb508c24bf98b81c5b1"
+    },
+    "licenses/mcp-python/pydantic-settings/licenses/LICENSE": {
+      "size": 1103,
+      "sha256": "eb355a753e020346d33d83bf9769135b89fc610568ac531a01c295bcee7fd998"
+    },
+    "licenses/mcp-python/pydantic/licenses/LICENSE": {
+      "size": 1129,
+      "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3"
+    },
+    "licenses/mcp-python/pydantic_core/licenses/LICENSE": {
+      "size": 1101,
+      "sha256": "fbe7f615f18d135c07000e5a86325db27f42c7729699ef166ac1f7a3f4586bf4"
+    },
+    "licenses/mcp-python/python-dotenv/licenses/LICENSE": {
+      "size": 1556,
+      "sha256": "80619b7049f08c81683ad0e01f08f257a840652dd71ee83146d36658c7d2c2b9"
+    },
+    "licenses/mcp-python/python-multipart/licenses/LICENSE.txt": {
+      "size": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "licenses/mcp-python/pythonnet/licenses/AUTHORS.md": {
+      "size": 5096,
+      "sha256": "65a13631f078bed51e9a4033dea257e57a7f23097f3003b1ce1ba1c8a9136c93"
+    },
+    "licenses/mcp-python/pythonnet/licenses/LICENSE": {
+      "size": 1104,
+      "sha256": "e1dc3a6ff017a6800dc27a7220500f512b95fbcd996d38ebbbff85c693245369"
+    },
+    "licenses/mcp-python/pywin32/licenses/adodbapi/license.txt": {
+      "size": 26925,
+      "sha256": "5ea2f23c7f00c3006bacf267183e816d8d4b6dc95ea57a4ddb0ff81de6d8719e"
+    },
+    "licenses/mcp-python/pywin32/licenses/com/License.txt": {
+      "size": 1570,
+      "sha256": "fad39c18fc3825fa278db1c86fd52cf88d7c525b3c2fbf7817fa383cbae4d423"
+    },
+    "licenses/mcp-python/pywin32/licenses/com/win32comext/mapi/src/MAPIStubLibrary/LICENSE": {
+      "size": 1087,
+      "sha256": "1c4cf44d2fb8bf2d10214d6da80cc9e05502824cc4460f35be4c7bcb4cde53da"
+    },
+    "licenses/mcp-python/pywin32/licenses/isapi/README.txt": {
+      "size": 330,
+      "sha256": "41383bcc95edb8138d37077ae54bfdcbd2a3b77bf745a8529a9c161146e22303"
+    },
+    "licenses/mcp-python/pywin32/licenses/pythonwin/License.txt": {
+      "size": 1541,
+      "sha256": "a74d826efb242db087b850348e20abbfd591b51e2081f2048735290913872924"
+    },
+    "licenses/mcp-python/pywin32/licenses/pythonwin/Scintilla/License.txt": {
+      "size": 873,
+      "sha256": "57ec79bbeab4fd1cf7460a7ad450d2ab01471810459aeae9e75e4c66b472095f"
+    },
+    "licenses/mcp-python/pywin32/licenses/pythonwin/pywin/idle/LICENSE.txt": {
+      "size": 12540,
+      "sha256": "a0fa1e7b8a4230055685e796548ac084a6c0eea395294574093bba72efd9191b"
+    },
+    "licenses/mcp-python/pywin32/licenses/win32/License.txt": {
+      "size": 1541,
+      "sha256": "a74d826efb242db087b850348e20abbfd591b51e2081f2048735290913872924"
+    },
+    "licenses/mcp-python/referencing/licenses/COPYING": {
+      "size": 1057,
+      "sha256": "42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c"
+    },
+    "licenses/mcp-python/rich/licenses/LICENSE": {
+      "size": 1056,
+      "sha256": "deed7c17a4318158190a3ea239cc879a5a50271cebb98ae7025f48fbe58dca15"
+    },
+    "licenses/mcp-python/rpds-py/licenses/LICENSE": {
+      "size": 1076,
+      "sha256": "8bcb72c82ea8ae74802293c41d93ad7d51434001b0ae45a603a5af0f507aee0a"
+    },
+    "licenses/mcp-python/shellingham/LICENSE": {
+      "size": 751,
+      "sha256": "f388fd38cad13112c1dc0f669bbe80e7f84541edbafb72f3030d2ca7642c3c9d"
+    },
+    "licenses/mcp-python/sse-starlette/licenses/AUTHORS": {
+      "size": 395,
+      "sha256": "c2ff63d2ecf128bbda8ab1b2016830a5da124202fbb97168685bb9946aed3f1a"
+    },
+    "licenses/mcp-python/sse-starlette/licenses/LICENSE": {
+      "size": 1511,
+      "sha256": "80af6bfccbebd2c14d4aab96695cab9950e177190cc80f5ef819e99996883e8e"
+    },
+    "licenses/mcp-python/starlette/licenses/LICENSE.md": {
+      "size": 1518,
+      "sha256": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf"
+    },
+    "licenses/mcp-python/trove-classifiers/licenses/LICENSE": {
+      "size": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "licenses/mcp-python/typer/licenses/LICENSE": {
+      "size": 1086,
+      "sha256": "58992cebcf8dfb6e40c4e2112ed12126c243666dca3912a3d78b7ecac4859d49"
+    },
+    "licenses/mcp-python/typing-inspection/licenses/LICENSE": {
+      "size": 1090,
+      "sha256": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3"
+    },
+    "licenses/mcp-python/typing_extensions/licenses/LICENSE": {
+      "size": 13936,
+      "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+    },
+    "licenses/mcp-python/uvicorn/licenses/LICENSE.md": {
+      "size": 1526,
+      "sha256": "efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371"
+    },
+    "licenses/vtk-numpy/numpy/LICENSE.txt": {
+      "size": 45831,
+      "sha256": "a804dff0ead9fadc5293456410bcbfc32bf024be9c4513459663fb7b442d2341"
+    },
+    "licenses/vtk-numpy/numpy/numpy/_core/include/numpy/libdivide/LICENSE.txt": {
+      "size": 1039,
+      "sha256": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150"
+    },
+    "licenses/vtk-numpy/numpy/numpy/_core/src/common/pythoncapi-compat/COPYING": {
+      "size": 704,
+      "sha256": "aea41976c720f91bd19725c16916a1ace40eb1ea42620d340e587a5de4bbcea0"
+    },
+    "licenses/vtk-numpy/numpy/numpy/_core/src/highway/LICENSE": {
+      "size": 21155,
+      "sha256": "d208152e2777ffd0126eacc1bd21c0320d69e4e6b622d21a2a12a47e8ef73763"
+    },
+    "licenses/vtk-numpy/numpy/numpy/_core/src/multiarray/dragon4_LICENSE.txt": {
+      "size": 1441,
+      "sha256": "b0fd592d4ead563148e3977e7b589169d46a5ef2ff133c755a81af880a3fc919"
+    },
+    "licenses/vtk-numpy/numpy/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md": {
+      "size": 1542,
+      "sha256": "a732977853530066790c42817087f4829b518dd98d340c916acbfd227e39d3cb"
+    },
+    "licenses/vtk-numpy/numpy/numpy/_core/src/umath/svml/LICENSE": {
+      "size": 1573,
+      "sha256": "585483905b13d4b42f800c55ba99e89d6e2e33ccd5f503e201c07531d148ff41"
+    },
+    "licenses/vtk-numpy/numpy/numpy/fft/pocketfft/LICENSE.md": {
+      "size": 1523,
+      "sha256": "8db000e158c162e7249787852d8c69764706502ccee725c06641b31c1e95c8af"
+    },
+    "licenses/vtk-numpy/numpy/numpy/linalg/lapack_lite/LICENSE.txt": {
+      "size": 2314,
+      "sha256": "19060ef465e1797d682ee0fc3081bd25ab1395e995e43d25c9d13c95d9a3cd6b"
+    },
+    "licenses/vtk-numpy/numpy/numpy/ma/LICENSE": {
+      "size": 1616,
+      "sha256": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7"
+    },
+    "licenses/vtk-numpy/numpy/numpy/random/LICENSE.md": {
+      "size": 3582,
+      "sha256": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a"
+    },
+    "licenses/vtk-numpy/numpy/numpy/random/src/distributions/LICENSE.md": {
+      "size": 2805,
+      "sha256": "cf5619f25b112d5ce7c896efffc8e610bcb345dfadcc19f2c1460aa48fff2c9e"
+    },
+    "licenses/vtk-numpy/numpy/numpy/random/src/mt19937/LICENSE.md": {
+      "size": 2986,
+      "sha256": "92c10699884321f1c2947fe2a70ab23b0fbf1507f756d89dd08f38c61fc3d4fa"
+    },
+    "licenses/vtk-numpy/numpy/numpy/random/src/pcg64/LICENSE.md": {
+      "size": 1176,
+      "sha256": "41190663b77bee5302386495a07b7eabfbfa571aa0ae2f11da6764162062fc4f"
+    },
+    "licenses/vtk-numpy/numpy/numpy/random/src/philox/LICENSE.md": {
+      "size": 1540,
+      "sha256": "322ac46d870c8aeead6c53adcccc839296fb3c8e456eae155081297daf7f8013"
+    },
+    "licenses/vtk-numpy/numpy/numpy/random/src/sfc64/LICENSE.md": {
+      "size": 1253,
+      "sha256": "28cad82ce1379dc529df30da78ec012d7d0d1d576b03ddcb93388aee53659f59"
+    },
+    "licenses/vtk-numpy/numpy/numpy/random/src/splitmix64/LICENSE.md": {
+      "size": 340,
+      "sha256": "454ec7350e478e037061850b67395753b425b1cb0a34bbc26290b020bf89d763"
+    },
+    "licenses/vtk-numpy/vtk/LICENSE": {
+      "size": 1795,
+      "sha256": "fb3c1d41b57425cf3026c4bb4cd244c982a7a9475596424de5d1b7f32ea78285"
+    },
+    "manifests/dependencies.json": {
+      "size": 1041,
+      "sha256": "d088de5355f858e0285fd098a61cf2fe84e766445b51ce2a31d069b5ec2cdca3"
+    },
+    "manifests/modules.json": {
+      "size": 2977,
+      "sha256": "f4d5a3edb73f539edeaba01369e9b6d0b644d546547373c33f76906e7495282d"
+    },
+    "manifests/release.json": {
+      "size": 434,
+      "sha256": "cb3f1a58dc46c3d3a58f9b606e6c28a98d7b3fbfe0621b33fc4bcc8fd0f6fbbc"
+    },
+    "manifests/requirements-mcp.lock": {
+      "size": 4531,
+      "sha256": "647d4836fe06026f1adf416027b9ae7a23b05b539423497a5f91518c53d78041"
+    },
+    "manifests/requirements-vtk.lock": {
+      "size": 303,
+      "sha256": "408cbc5ead62ae8a795280857c0e27e38575a1d6e2d9d06dd6a447ff9923197d"
+    },
+    "manifests/wheels-mcp.json": {
+      "size": 15270,
+      "sha256": "93c6fec2800f525aac69389710710709ec0e1a4f816083e3c7aeebd0009c71b2"
+    },
+    "manifests/wheels-vtk.json": {
+      "size": 950,
+      "sha256": "7b9681685694df4c1a25cf9616565de5f0306b0b03c6662a7e9ed552a2f21cc4"
+    },
+    "quality/mesh_check.py": {
+      "size": 8968,
+      "sha256": "7ec7aa7e560574e7b25c6b794a45bdcad5a3c24647ebf21e5535ff84a6fe80cb"
+    },
+    "quality/nc_parser.py": {
+      "size": 6362,
+      "sha256": "09053a9d2f536d628800f71438a3d5af532d5f46db9a9d2c9a6f5d7f8226e6f8"
+    },
+    "restore.ps1": {
+      "size": 252,
+      "sha256": "3e6319caa225b5db5379859242303662bfa1b8dc4ecab4fc34f28bade1805cd5"
+    },
+    "skills/nxopen-journal/LICENSE": {
+      "size": 1099,
+      "sha256": "9ce13b2ff8668df94172a3b8d46ab5165373303f9b1cb230c8e1e923296ac8ae"
+    },
+    "skills/nxopen-journal/NOTICE": {
+      "size": 437,
+      "sha256": "d620302a0889db89dc4f329e884703538d8e628c47a80d4bea7b627d4cfa0993"
+    },
+    "skills/nxopen-journal/TRADEMARK.md": {
+      "size": 985,
+      "sha256": "31765bb3aea61dc7180d8bea5d8d50e70a278a9363fd47c4376a08cf1ac791d9"
+    },
+    "skills/nxopen-journal/nxlib/__init__.py": {
+      "size": 2577,
+      "sha256": "bb04660c2a15f7964f8bf3cab8566e586262bdb9694c4b5334782181579570b2"
+    },
+    "skills/nxopen-journal/nxlib/assembly.py": {
+      "size": 6769,
+      "sha256": "8908dffa4361172664917ee54b540c7afc3c31659179977558a55a79eec87b68"
+    },
+    "skills/nxopen-journal/nxlib/audit.py": {
+      "size": 39779,
+      "sha256": "be9043688ffb7f892d8dad6512430683f52c6f0dc804c229a85ff31c274aaf7a"
+    },
+    "skills/nxopen-journal/nxlib/drafting.py": {
+      "size": 7848,
+      "sha256": "0c9e533a7c9218bbf4748e5b0882d3f50c4a15996b567606484d203e306a5d96"
+    },
+    "skills/nxopen-journal/nxlib/exchange.py": {
+      "size": 13459,
+      "sha256": "5d0b486800b19ae23325e646b2f7e415477a1e9b117eaa78d7227ddd6acb18a0"
+    },
+    "skills/nxopen-journal/nxlib/measure.py": {
+      "size": 132726,
+      "sha256": "5d172a7a253adc844ab7bd3f63f92532d6697bf8e5fa05bd64cb51c022a69d74"
+    },
+    "skills/nxopen-journal/nxlib/modeling.py": {
+      "size": 43077,
+      "sha256": "9a1d881eeee23a42c4ad794ea51f53fa36821982238ac992a41763f43215a0c4"
+    },
+    "skills/nxopen-journal/nxlib/reverse.py": {
+      "size": 27349,
+      "sha256": "838764babd97775e60652bb545b15f59f572a9b5a71bcbb9b64e765446407416"
+    },
+    "skills/nxopen-journal/nxlib/rolling.py": {
+      "size": 33780,
+      "sha256": "1d9755f959d2f6030b291e44f58eed46a553ac9d04e225fe536213a87563b38f"
+    },
+    "skills/nxopen-journal/nxlib/session.py": {
+      "size": 3885,
+      "sha256": "27c25683a4c2e1c44e85c9a3677e1990657176ce3ef7e4d04313cdb9a7a03c83"
+    },
+    "skills/nxopen-journal/nxlib/skeleton.py": {
+      "size": 5413,
+      "sha256": "0b9050600b39e8cbbf1962cb367a880fc1404b8bd60f42692a8888be86d56165"
+    },
+    "skills/nxopen-journal/nxlib/structure_inference.py": {
+      "size": 52699,
+      "sha256": "8dc2b823dabe91f0b8499f54f9dab9ca5de206c890b3bf34f6af809e77dcb70b"
+    },
+    "skills/nxopen-journal/nxlib/structures.py": {
+      "size": 58720,
+      "sha256": "c11966283374b9efcfa18d5beaaaf0e65076541153f19ad304a7903312f41367"
+    },
+    "skills/nxopen-journal/nxlib/template.py": {
+      "size": 15636,
+      "sha256": "eb1a6eb39c1137dc11e2328f8bf898c0a6c54a2f8a1d6fc0a324d4d42b46a16c"
+    },
+    "skills/nxopen-journal/nxlib/testing.py": {
+      "size": 2228,
+      "sha256": "5a8ac9dd8df866b89429bba9f63c579d7d836409bf16a2aa1baa36e99ea009df"
+    },
+    "skills/nxopen-journal/nxlib/transitions.py": {
+      "size": 13728,
+      "sha256": "a7c0b91fdb82965b09015bc67d69ebf1f0058d5a37d66e71df5f6cb1b08d4f2b"
+    },
+    "skills/nxopen-journal/stl_math.py": {
+      "size": 8476,
+      "sha256": "c6c5acf57a049107d103cdf6102a2bc119d1c493320d5880e440e5ff37218722"
+    },
+    "toolkit.ps1": {
+      "size": 236,
+      "sha256": "578b97660f3da585ee1ddb3f003b82d6cdc49bcdb8fbbc2c00a0b753ebea0a4d"
+    },
+    "uninstall.ps1": {
+      "size": 256,
+      "sha256": "1e614e0b6a5485727cccfca2c4bec072d74e65f60c890ef775979342e0f1010c"
+    },
+    "update.ps1": {
+      "size": 250,
+      "sha256": "c05bd2e7d6f831e0447f236b6bd0ee76bfc89fdebc8297c89df59bfa066bb718"
+    },
+    "verify.ps1": {
+      "size": 250,
+      "sha256": "0158b020515f42cd75c3a1fa2a841ce1f64f6f70b83cf1c675cd0e674547efe8"
+    }
+  }
+}

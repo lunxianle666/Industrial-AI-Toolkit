@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "toolkit_version": "v1.0.0-preview.1",
+  "release_channel": "LIMITED_VALIDATION_PREVIEW",
+  "modules": {
+    "catalog": {
+      "category": "核心",
+      "path": "core/toolkit.py",
+      "usage": "toolkit.ps1 discover",
+      "dependencies": "Windows CPython 3.12",
+      "capability": "目录发现和状态查询",
+      "authorization": "允许只读"
+    },
+    "nc-offline": {
+      "category": "核心",
+      "path": "quality/nc_parser.py",
+      "usage": "toolkit.ps1 nc-check --input <offline-file> [--dialect AUTO|NX_GENERIC|SIM01]",
+      "dependencies": "CPython 3.12",
+      "capability": "教学 NC 有限字地址解析",
+      "authorization": "只处理离线教学副本"
+    },
+    "nx-journal": {
+      "category": "可选",
+      "path": "cad/smoke.py",
+      "usage": "toolkit.ps1 nx-run --journal <journal> --work <work-dir>",
+      "dependencies": "合法 NX 12.0.0.27，NX 内置 Python 3.6.1",
+      "capability": "NX 批处理和原生验证。需读取领域指南和原生回执",
+      "authorization": "仅运行受信脚本和副本。实际机床操作禁用"
+    },
+    "nxopen-mcp": {
+      "category": "可选",
+      "path": "integrations/launch_nxopen_mcp.py",
+      "usage": "toolkit.ps1 register --project <workspace> --mcp --config <local.json>",
+      "dependencies": "独立 MCP Python 与用户有权使用的本机索引",
+      "capability": "离线精确查询，项目级注册",
+      "authorization": "项目目录写入。索引限合法访问范围"
+    },
+    "vtk-mesh": {
+      "category": "可选",
+      "path": "quality/mesh_check.py",
+      "usage": "toolkit.ps1 mesh-check --input <mesh> --unit mm --config <local.json>",
+      "dependencies": "独立 Python 3.12，VTK 9.6.2，NumPy 2.5.3",
+      "capability": "闭合性、方向、连通性与可信体积。证据不足返回 UNKNOWN",
+      "authorization": "只读网格副本"
+    },
+    "nx-agent": {
+      "category": "独立恢复模块",
+      "path": null,
+      "usage": "参阅 docs/workflows.md",
+      "dependencies": "冻结 Git 源码及授权 NX",
+      "capability": "基础 CAD、受控 QA 和原生制图。阶段三 PENDING，阶段四本机局部验收",
+      "authorization": "源码确权前走个人包。变更只在恢复副本"
+    },
+    "nx12-journal-legacy": {
+      "category": "历史",
+      "path": null,
+      "usage": "参阅 docs/workflows.md",
+      "dependencies": "历史 v0.2 记录与改动前副本",
+      "capability": "完整 v0.2 工作树未找到",
+      "authorization": "恢复后先做原生回归"
+    },
+    "autocad-sketchup": {
+      "category": "外部商业依赖",
+      "path": null,
+      "usage": "参阅 docs/workflows.md",
+      "dependencies": "合法厂商安装及对应许可",
+      "capability": "既有相邻流程证据可参考",
+      "authorization": "当前实机签名问题保留"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "v1.0.0-preview.1",
+  "channel": "LIMITED_VALIDATION_PREVIEW",
+  "platform": "windows-x64",
+  "release_type": "github-prerelease",
+  "archive": "Industrial-AI-Toolkit-v1.0.0-preview.1-windows.zip",
+  "first_party": {
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2026 lunxianle666"
+  },
+  "origin": {
+    "version": "v1.0.0-rc1",
+    "commit": "2198ba1c7324314181ff4186ad6cbf6c7671f116"
+  }
+}
